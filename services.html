@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services - Your Name</title>
+    <style>
+        /* === Same shared styles === */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            color: #222;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px 50px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+            border-radius: 8px;
+        }
+        nav {
+            display: flex;
+            gap: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+        nav a {
+            text-decoration: none;
+            color: #005a9c;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+        nav a:hover { text-decoration: underline; }
+        nav a.active {
+            color: #003366;
+            text-decoration: underline;
+            font-weight: 600;
+        }
+        h1 {
+            font-size: 2rem;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+        h2 {
+            font-size: 1.3rem;
+            margin-top: 25px;
+            margin-bottom: 10px;
+            color: #003366;
+        }
+        ul { padding-left: 20px; }
+        ul li { margin-bottom: 6px; }
+        @media (max-width: 700px) {
+            .container { padding: 20px; }
+            nav { gap: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <nav>
+        <a href="index.html">About</a>
+        <a href="cv.html">CV</a>
+        <a href="publications.html">Publications</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="students.html">Students</a>
+        <a href="services.html" class="active">Services</a>
+    </nav>
+
+    <h1>Professional Services</h1>
+
+    <h2>Journal Reviewing</h2>
+    <ul>
+        <li><em>Journal of Machine Learning Research</em></li>
+        <li><em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em></li>
+        <li><em>Artificial Intelligence Review</em></li>
+    </ul>
+
+    <h2>Conference Program Committees</h2>
+    <ul>
+        <li>NeurIPS (2024, 2025)</li>
+        <li>ICML (2024, 2025)</li>
+        <li>ICLR (2025)</li>
+        <li>AAAI (2024)</li>
+    </ul>
+
+    <h2>University Service</h2>
+    <ul>
+        <li>Department Graduate Committee Member</li>
+        <li>Faculty Search Committee Member</li>
+        <li>Curriculum Development Committee</li>
+    </ul>
+
+</div>
+
+</body>
+</html>

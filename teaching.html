@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teaching - Your Name</title>
+    <style>
+        /* === Same shared styles === */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            color: #222;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px 50px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+            border-radius: 8px;
+        }
+        nav {
+            display: flex;
+            gap: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+        nav a {
+            text-decoration: none;
+            color: #005a9c;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+        nav a:hover { text-decoration: underline; }
+        nav a.active {
+            color: #003366;
+            text-decoration: underline;
+            font-weight: 600;
+        }
+        h1 {
+            font-size: 2rem;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+            margin-bottom: 25px;
+        }
+        .course {
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .course .code {
+            font-weight: 600;
+            color: #003366;
+        }
+        .course .name {
+            font-weight: 600;
+            font-size: 1.05rem;
+        }
+        .course .semester {
+            color: #555;
+            font-style: italic;
+        }
+        @media (max-width: 700px) {
+            .container { padding: 20px; }
+            nav { gap: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <nav>
+        <a href="index.html">About</a>
+        <a href="cv.html">CV</a>
+        <a href="publications.html">Publications</a>
+        <a href="teaching.html" class="active">Teaching</a>
+        <a href="students.html">Students</a>
+        <a href="services.html">Services</a>
+    </nav>
+
+    <h1>Teaching</h1>
+
+    <div class="course">
+        <div class="code">CS 101</div>
+        <div class="name">Introduction to Computer Science</div>
+        <div class="semester">Spring 2026</div>
+    </div>
+
+    <div class="course">
+        <div class="code">CS 315</div>
+        <div class="name">Machine Learning</div>
+        <div class="semester">Fall 2025</div>
+    </div>
+
+    <div class="course">
+        <div class="code">CS 450</div>
+        <div class="name">Deep Learning and Large Language Models</div>
+        <div class="semester">Fall 2025</div>
+    </div>
+
+    <div class="course">
+        <div class="code">CS 520</div>
+        <div class="name">Advanced Topics in Trustworthy AI</div>
+        <div class="semester">Spring 2025</div>
+    </div>
+
+</div>
+
+</body>
+</html>
