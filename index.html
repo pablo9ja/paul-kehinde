@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Name - Academic Website</title>
+    <style>
+        /* ---------- RESET & BASE ---------- */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f5f5f5;
+            color: #222;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px 50px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.05);
+            border-radius: 8px;
+        }
+
+        /* ---------- HEADER / NAV ---------- */
+        nav {
+            display: flex;
+            gap: 30px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 15px;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+        nav a {
+            text-decoration: none;
+            color: #005a9c;
+            font-weight: 500;
+            font-size: 1.1rem;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* ---------- MAIN LAYOUT ---------- */
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 40px;
+        }
+
+        /* ---------- LEFT COLUMN ---------- */
+        .left-col {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .left-col h1 {
+            font-size: 1.8rem;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+        .left-col .title {
+            font-size: 1rem;
+            color: #444;
+            font-weight: 500;
+        }
+        .left-col .institution {
+            font-size: 0.95rem;
+            color: #555;
+            margin-top: -5px;
+        }
+        .left-col .divider {
+            border: none;
+            border-top: 2px solid #ddd;
+            margin: 10px 0;
+        }
+        .left-col .section-title {
+            font-weight: 600;
+            font-size: 1.1rem;
+            margin-top: 5px;
+        }
+        .left-col .contact {
+            list-style: none;
+            font-size: 0.95rem;
+        }
+        .left-col .contact li {
+            margin-bottom: 5px;
+        }
+        .left-col .contact a {
+            color: #005a9c;
+            text-decoration: none;
+        }
+        .left-col .contact a:hover {
+            text-decoration: underline;
+        }
+
+        /* ---------- RIGHT COLUMN ---------- */
+        .right-col {
+            display: flex;
+            flex-direction: column;
+            gap: 25px;
+        }
+        .right-col h2 {
+            font-size: 1.3rem;
+            font-weight: 600;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+        .right-col p {
+            margin-bottom: 10px;
+        }
+        .right-col ul {
+            padding-left: 20px;
+        }
+        .right-col ul li {
+            margin-bottom: 6px;
+        }
+
+        /* ---------- RESPONSIVE ---------- */
+        @media (max-width: 700px) {
+            .main-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            .container {
+                padding: 20px;
+            }
+            nav {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- ====== NAVIGATION ====== -->
+    <nav>
+        <a href="#">About</a>
+        <a href="#">CV</a>
+        <a href="#">Publications</a>
+        <a href="#">Students</a>
+        <a href="#">Teaching</a>
+        <a href="#">Services</a>
+    </nav>
+
+    <!-- ====== MAIN CONTENT ====== -->
+    <div class="main-grid">
+
+        <!-- ====== LEFT COLUMN ====== -->
+        <div class="left-col">
+            <h1>Your Full Name</h1>
+            <div class="title">Assistant Professor of Computer Science</div>
+            <div class="institution">Department of Computer Science<br />Your University Name</div>
+
+            <hr class="divider" />
+
+            <div class="section-title">About</div>
+            <p style="font-size:0.95rem; color:#333;">
+                [Brief bio: your research interests, background, and what you work on.]
+            </p>
+
+            <hr class="divider" />
+
+            <div class="section-title">Contact</div>
+            <ul class="contact">
+                <li><strong>Email:</strong> <a href="mailto:youremail@university.edu">youremail@university.edu</a></li>
+                <li><strong>Office:</strong> Your Building, Room #</li>
+                <li><strong>Phone:</strong> (123) 456-7890</li>
+                <li><strong>Website:</strong> <a href="#">yourwebsite.github.io</a></li>
+            </ul>
+        </div>
+
+        <!-- ====== RIGHT COLUMN ====== -->
+        <div class="right-col">
+
+            <!-- About Section -->
+            <div>
+                <h2>About</h2>
+                <p>
+                    I am an Assistant Professor in the Department of Computer Science at
+                    <strong>Your University</strong>. My research focuses on
+                    <strong>Trustworthy and Robust Artificial Intelligence</strong>,
+                    <strong>Machine Learning with Noisy and Imbalanced Data</strong>,
+                    and <strong>AI Applications in Healthcare and Cybersecurity</strong>.
+                </p>
+                <p>
+                    I am looking for motivated Master's and Ph.D. students to join my
+                    research group. Fully funded positions are available for qualified
+                    candidates.
+                </p>
+            </div>
+
+            <!-- Publications -->
+            <div>
+                <h2>Publications</h2>
+                <ul>
+                    <li><strong>Author, A., &amp; Author, B.</strong> (2025). Title of the paper. <em>Journal Name</em>, Volume(Issue), pages. <a href="#">[PDF]</a></li>
+                    <li><strong>Author, A., Author, C., &amp; Author, D.</strong> (2024). Another paper title. <em>Conference Name</em>, pages. <a href="#">[PDF]</a></li>
+                    <li><strong>Author, A.</strong> (2023). A third publication. <em>Journal Name</em>, Volume(Issue), pages. <a href="#">[PDF]</a></li>
+                </ul>
+            </div>
+
+            <!-- Students -->
+            <div>
+                <h2>Students</h2>
+                <ul>
+                    <li><strong>Current:</strong> Student A (Ph.D.), Student B (M.Sc.)</li>
+                    <li><strong>Alumni:</strong> Student C (now at X), Student D (now at Y)</li>
+                    <li><strong>Interested in joining?</strong> Please email me with your CV and a brief introduction to your research interests.</li>
+                </ul>
+            </div>
+
+            <!-- Teaching -->
+            <div>
+                <h2>Teaching</h2>
+                <ul>
+                    <li><strong>Spring 2026:</strong> CS 101 – Introduction to Computer Science</li>
+                    <li><strong>Fall 2025:</strong> CS 315 – Machine Learning</li>
+                    <li><strong>Fall 2025:</strong> CS 450 – Deep Learning and Large Language Models</li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div>
+                <h2>Services</h2>
+                <ul>
+                    <li>Reviewer for <em>Journal of Machine Learning Research</em></li>
+                    <li>Program Committee for <em>NeurIPS</em>, <em>ICML</em></li>
+                    <li>Department Graduate Committee Member</li>
+                </ul>
+            </div>
+
+        </div>
+        <!-- end right-col -->
+
+    </div>
+    <!-- end main-grid -->
+
+</div>
+<!-- end container -->
+
+</body>
+</html>
